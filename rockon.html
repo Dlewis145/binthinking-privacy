@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>RockOn Privacy Policy</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f4f1e8;
+      color: #1f2a22;
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 44px 22px 72px; }
+    header { border-bottom: 2px solid #c8a951; padding-bottom: 22px; margin-bottom: 30px; }
+    .eyebrow { margin: 0 0 6px; color: #6b5a29; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { margin: 0; font-size: clamp(30px, 6vw, 42px); line-height: 1.08; letter-spacing: -0.02em; }
+    .date { margin: 12px 0 0; color: #56635a; font-size: 14px; }
+    h2 { margin: 32px 0 8px; font-size: 21px; line-height: 1.25; }
+    h2.card { background: #fffdf7; border: 1px solid #e0d8c4; border-radius: 16px 16px 0 0; padding: 18px 22px 0; margin-bottom: 0; }
+    h2.card + ul { background: #fffdf7; border: 1px solid #e0d8c4; border-top: 0; border-radius: 0 0 16px 16px; margin-top: 0; padding: 4px 22px 16px 44px; }
+    p, li { color: #29352d; }
+    ul { padding-left: 22px; }
+    li { margin: 7px 0; }
+    strong { color: #152019; }
+    code { background: #ece7d8; padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+    a { color: #2f6b45; }
+    footer { margin-top: 42px; padding-top: 18px; border-top: 1px solid #d8cfb9; color: #5d685f; font-size: 14px; }
+    @media (max-width: 480px) { main { padding: 28px 17px 56px; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">RockOn</p>
+    <h1>Privacy Policy</h1>
+    <p class="date">Effective date: December 29, 2026</p>
+  </header>
+<p>RockOn is a field rock-pin and pickup app for Saskatchewan farms, published by Mek-Eng (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;). This policy explains what information the RockOn Android app (package <code>ca.danny.rockon</code>) handles, where it goes, and the choices you have.</p>
+<h2 class="card">The short version</h2>
+<ul>
+<li><strong>No RockOn account is required.</strong> The app works locally without signing in, and the current version has no Google sign-in or cloud sync.</li>
+<li><strong>RockOn stores your fields, rock pins and settings on your device.</strong> There is no developer-operated server, no ads, no analytics and no crash reporting.</li>
+<li><strong>We do not receive, sell or share your personal information.</strong></li>
+<li><strong>Location access is optional and used on your device</strong> to show your position on the map, drop rock pins and measure distances to them. We do not receive your device location.</li>
+<li><strong>Map imagery and map tiles are requested directly from the map provider you choose</strong>; those providers receive standard network request information as described below.</li>
+<li><strong>You choose whether to export, back up or share your data.</strong></li>
+</ul>
+<h2>Information stored on your device</h2>
+<p>RockOn keeps the information you enter in the app&#x27;s local storage on your device:</p>
+<ul>
+<li>Field names, positions, drawn boundaries and the map view for each field.</li>
+<li>Rock pin positions (GPS coordinates and accuracy), pin numbers, the account name you set that is shown as &quot;Added by&quot;, the field a rock is in, whether a rock is picked up or marked as not picked, and pin timestamps/notes.</li>
+<li>Your settings: map provider choice, the satellite/street map pair, collection mode, route selection, tutorial and tip progress, and the last map view.</li>
+<li>Offline field map images on Android (stored in the app&#x27;s IndexedDB).</li>
+<li>Your local account display name (a name label stored only on this device; it is not an online account) and the locally cached RockOn Pro entitlement (the last confirmed Google Play purchase status).</li>
+</ul>
+<p>This information stays on the device unless you export it yourself. Clearing the app&#x27;s data or uninstalling the app removes the app&#x27;s local data. Exported Markdown files remain wherever you saved or shared them.</p>
+<p>If Android&#x27;s device backup is enabled, your device&#x27;s backup provider (for example, Google) may back up app data according to your device backup settings. That backup is controlled by you and your device/backup provider, not by us.</p>
+<h2>Location</h2>
+<p>With your permission, RockOn uses your device&#x27;s location while the app is in use to show your position on the map (the blue position dot), record the coordinates of each rock pin you leave, and compute straight-line distances and pickup routes between your position and your rocks. The current version does not send your location to us or store a location history. You can deny the location permission and still use the app&#x27;s lists, fields and map (the position dot and GPS pin coordinates will not be available).</p>
+<h2>Map imagery and network requests</h2>
+<p>The map is displayed with Leaflet, and with MapLibre GL JS when you choose an OpenFreeMap vector style. Depending on the map provider you choose in the app (Map source), the app requests imagery or map tiles from:</p>
+<ul>
+<li>the Saskatchewan Geospatial Imagery Collaborative (SGIC) public orthophotos,</li>
+<li>NASA EOSDIS GIBS (NASA Blue Marble and NASA VIIRS True Colour),</li>
+<li>EOxCloudless Sentinel-2 imagery,</li>
+<li>OpenFreeMap vector styles (using OpenStreetMap data via OpenMapTiles),</li>
+<li>OpenStreetMap Standard, OpenTopoMap and HOT OSM tile services.</li>
+</ul>
+<p>These requests include the requested map coordinates and standard network information such as your IP address; the providers need that information to return the imagery. We do not receive that information from the providers. Live map imagery and tiles require an internet connection; a downloaded field image can be shown offline on Android.</p>
+<h2>Export, import and backup</h2>
+<p>RockOn can export your fields and rock pins as one Markdown file to <code>Documents/RockOn</code> on Android or download it in a browser, and import a file you choose. Those files are created and shared only when you choose to do so, and are not uploaded to us. Markdown export/import is part of RockOn Pro.</p>
+<h2>Google Play purchases</h2>
+<p>RockOn Pro is an optional one-time in-app purchase processed by Google Play. Google Play handles the payment; we do not receive or store your payment card details. The app asks Google Play whether the Google Play account signed into your device owns RockOn Pro and remembers the last confirmed result on the device so Pro can keep working while offline. A purchase works on devices signed into the same Google Play account; a different Google Play account needs its own purchase. Google&#x27;s handling of payments is covered by Google Play&#x27;s own privacy terms.</p>
+<h2>No advertising or tracking</h2>
+<p>The current version contains no advertising SDKs, no analytics SDKs and no cross-app tracking. We do not build advertising or user profiles.</p>
+<h2>Children&#x27;s privacy</h2>
+<p>RockOn is intended for farm and fieldwork use and is not directed to children. We do not knowingly collect personal information from children.</p>
+<h2>Security and retention</h2>
+<p>Your fields and rock pins are kept on your device. No method of storage or transmission is completely secure, so protect access to your device and back up anything important. We do not retain a copy of your data on a server. Local app data remains until you clear it or uninstall the app; exported files remain where you save them.</p>
+<h2>Future features</h2>
+<p>Other future features that change how information is handled (for example optional account sign-in or cloud sync) will be reflected here before they are enabled.</p>
+<h2>Changes to this policy</h2>
+<p>We may update this policy as the app changes. The updated version will show a new effective date. If a change materially affects how information is handled, we will provide notice in the app or in the Google Play listing before the change takes effect.</p>
+<h2>Contact</h2>
+<p>Questions about this policy or RockOn&#x27;s privacy practices can be sent to <code>mekeng.developer@gmail.com</code>.</p>
+  <footer>Questions: <a href="mailto:mekeng.developer@gmail.com">mekeng.developer@gmail.com</a></footer>
+</main>
+</body>
+</html>
